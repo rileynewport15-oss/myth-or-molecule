@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BCAAs | Myth or Molecule?</title>
+  <meta name="description" content="Do BCAAs build muscle? We follow branched-chain amino acids from the scoop to your muscle cells.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="nav-logo" href="../index.html">Myth <span>or</span> Molecule?</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#supplements" aria-current="page">Supplements</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="checklist.html">Before You Buy</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="supp verdict-myth">
+
+      <!-- ===== Page header ===== -->
+      <header class="supp-hero">
+        <div class="container">
+          <a class="back-link" href="../index.html#supplements">&larr; All supplements</a>
+          <div class="supp-meta">
+            <span class="supp-num">02 / 06</span>
+            <span class="badge badge-myth">Myth</span>
+          </div>
+          <h1 class="supp-title">BCAAs</h1>
+          <p class="supp-summary">The drink you see people sipping between sets. Can three amino acids really build muscle on their own?</p>
+        </div>
+      </header>
+
+      <!-- ===== Jump links ===== -->
+      <nav class="jump" aria-label="On this page">
+        <div class="container">
+          <ul>
+            <li><a href="#claim">The Claim</a></li>
+            <li><a href="#science">What Actually Happens</a></li>
+            <li><a href="#evidence">The Evidence</a></li>
+            <li><a href="#verdict">The Verdict</a></li>
+            <li><a href="#references">References</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- ===== 1. The Claim ===== -->
+      <section class="supp-section" id="claim">
+        <div class="container prose">
+          <span class="step-label">Step 1</span>
+          <h2>The Claim</h2>
+          <div class="claims">
+            <blockquote class="claim-bubble">
+              &ldquo;BCAAs build muscle and stop breakdown.&rdquo;
+              <footer>Heard at the gym</footer>
+            </blockquote>
+          </div>
+          <p>It sounds like a shortcut: sip some amino acids, build muscle, skip the full meal. Let's follow BCAAs from the scoop to your muscle cells and see if that holds up.</p>
+        </div>
+      </section>
+
+      <!-- ===== 2. What Actually Happens ===== -->
+      <section class="supp-section" id="science">
+        <div class="container prose">
+          <span class="step-label">Step 2</span>
+          <h2>What Actually Happens</h2>
+
+          <h3>What's actually in the scoop</h3>
+          <p>
+            <dfn>BCAAs</dfn> stands for branched-chain amino acids. There are just three: <strong>leucine, valine, and isoleucine</strong>.
+            They are 3 of the 9 <dfn>essential amino acids</dfn>, the amino acids your body can't make in large enough amounts, so you have to get them from food
+            <span class="cite">(Wolfe, 2017)</span>.
+          </p>
+
+          <h3>What your muscle needs to build</h3>
+          <p>
+            Building new muscle protein is called <dfn>muscle protein synthesis</dfn>. To do it, your muscle cells need
+            <strong>all 20 amino acids</strong> available, including <strong>all 9 essential ones</strong>
+            <span class="cite">(Wolfe, 2017)</span>.
+          </p>
+          <p>
+            A BCAA drink gives you only 3. So where do the rest come from? With only those 3 in your blood,
+            the missing amino acids have to come from <strong>breaking down your own muscle</strong> <span class="cite">(Wolfe, 2017)</span>.
+            That's the opposite of what the label promises.
+          </p>
+
+          <!-- Interactive: toggle between a BCAA scoop and a complete protein -->
+          <figure class="aa-demo" aria-labelledby="aa-cap">
+            <p class="aa-demo-title" id="aa-cap">The 9 essential amino acids: what's in your shaker?</p>
+            <div class="aa-modes" role="group" aria-label="Choose a supplement">
+              <button type="button" data-mode="bcaa" aria-pressed="true">BCAA drink</button>
+              <button type="button" data-mode="complete" aria-pressed="false">Complete protein</button>
+            </div>
+            <ul class="aa-grid">
+              <li class="aa-tile"><b>H</b><span>Histidine</span></li>
+              <li class="aa-tile bcaa"><b>I</b><span>Isoleucine</span></li>
+              <li class="aa-tile bcaa"><b>L</b><span>Leucine</span></li>
+              <li class="aa-tile"><b>K</b><span>Lysine</span></li>
+              <li class="aa-tile"><b>M</b><span>Methionine</span></li>
+              <li class="aa-tile"><b>F</b><span>Phenylalanine</span></li>
+              <li class="aa-tile"><b>T</b><span>Threonine</span></li>
+              <li class="aa-tile"><b>W</b><span>Tryptophan</span></li>
+              <li class="aa-tile bcaa"><b>V</b><span>Valine</span></li>
+            </ul>
+            <p class="aa-status" role="status" aria-live="polite"
+               data-missing="Missing 6 essential amino acids. Your muscle can't finish the protein, so it has to break itself down to find them."
+               data-complete="All 9 essential amino acids, including the 3 BCAAs. Your muscle has what it needs to build."></p>
+          </figure>
+          <p>A whole protein, like the protein in food or a scoop of whey, provides all the essential amino acids your muscle needs to build, BCAAs included <span class="cite">(Wolfe, 2017)</span>.</p>
+
+          <div class="analogy">
+            <span class="analogy-label">Think of it like this</span>
+            <p>You can't finish a sentence if you only have three letters. Try writing &ldquo;build muscle&rdquo; with only L, V, and I (the one-letter codes for leucine, valine, and isoleucine):</p>
+            <div class="word-demo" aria-label="build muscle, with only the letters I and L filled in">
+              <span class="word"><span class="ltr"></span><span class="ltr"></span><span class="ltr">I</span><span class="ltr">L</span><span class="ltr"></span></span>
+              <span class="word"><span class="ltr"></span><span class="ltr"></span><span class="ltr"></span><span class="ltr"></span><span class="ltr">L</span><span class="ltr"></span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 3. The Evidence ===== -->
+      <section class="supp-section" id="evidence">
+        <div class="container prose">
+          <span class="step-label">Step 3</span>
+          <h2>The Evidence</h2>
+          <p>A 2017 review by Robert Wolfe looked at the research on BCAAs in humans. The title says it all: <em>&ldquo;Myth or reality?&rdquo;</em></p>
+
+          <div class="evidence-card">
+            <span class="evidence-source">Wolfe, 2017</span>
+            <ul class="check-list">
+              <li><strong>No human studies</strong> had measured muscle protein synthesis after people took BCAAs alone.</li>
+              <li>So the claim that BCAAs <strong>alone</strong> stimulate muscle protein synthesis is <strong>unwarranted</strong>: the evidence just isn't there.</li>
+            </ul>
+          </div>
+
+          <h3>What about &ldquo;stops breakdown&rdquo;?</h3>
+          <p>
+            Remember the missing pieces. With only 3 of the 9 essential amino acids, your body has to get the rest by breaking down its own muscle
+            <span class="cite">(Wolfe, 2017)</span>. A drink that leaves gaps can't fill them on its own.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== 4. The Verdict ===== -->
+      <section class="supp-section" id="verdict">
+        <div class="container prose">
+          <span class="step-label">Step 4</span>
+          <h2>The Verdict</h2>
+          <div class="verdict-card">
+            <span class="verdict-badge">Myth</span>
+            <p class="verdict-line">BCAAs alone can't build muscle. A complete protein already contains them.</p>
+            <ul>
+              <li>BCAAs are only 3 of the 9 essential amino acids.</li>
+              <li>Building muscle protein needs all of them, so the rest has to come from somewhere, like your own muscle.</li>
+              <li>No human study had even measured muscle protein synthesis after BCAAs alone <span class="cite">(Wolfe, 2017)</span>.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== References ===== -->
+      <section class="supp-section" id="references">
+        <div class="container prose">
+          <h2>References</h2>
+          <ul class="ref-list">
+            <li>
+              Wolfe, R. R. (2017). Branched-chain amino acids and muscle protein synthesis in humans: Myth or reality?
+              <em>Journal of the International Society of Sports Nutrition, 14</em>, 30.
+              <a href="https://doi.org/10.1186/s12970-017-0184-9" target="_blank" rel="noopener">https://doi.org/10.1186/s12970-017-0184-9</a>
+            </li>
+          </ul>
+          <p><a href="references.html">See all references &rarr;</a></p>
+        </div>
+      </section>
+
+    </article>
+
+    <!-- ===== Prev / next ===== -->
+    <nav class="container pager" aria-label="More supplements">
+      <a class="prev" href="whey-casein.html"><small>&larr; Previous</small><strong>Whey vs. Casein</strong></a>
+      <a class="next" href="collagen.html"><small>Next &rarr;</small><strong>Collagen</strong></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-title">Myth <span>or</span> Molecule?</p>
+      <p>An Unessay project for <em>Our Protein Rich World</em>, Duke University.</p>
+      <p class="footer-note">For education only, not medical advice. Talk to a doctor or registered dietitian before starting any supplement.</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

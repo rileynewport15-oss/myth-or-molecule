@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz | Myth or Molecule?</title>
+  <meta name="description" content="Six gym supplement claims. Is each one a myth, or a real molecule? Test yourself.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="nav-logo" href="../index.html">Myth <span>or</span> Molecule?</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#supplements">Supplements</a></li>
+        <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+        <li><a href="checklist.html">Before You Buy</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Test yourself</p>
+        <h1 class="supp-title">Myth or Molecule?</h1>
+        <p class="supp-summary">Six claims you've heard at the gym. For each one, decide: is it a <strong>myth</strong>, or is the <strong>molecule</strong> doing what they say?</p>
+      </div>
+    </header>
+
+    <section class="quiz-wrap">
+      <div class="container">
+        <div class="quiz" hidden>
+
+          <!-- Playing -->
+          <div class="quiz-play">
+            <div class="quiz-top">
+              <span class="quiz-count">Claim 1 of 6</span>
+              <span class="quiz-running" aria-live="polite">Score: 0</span>
+            </div>
+            <div class="quiz-bar" aria-hidden="true"><span></span></div>
+
+            <span class="quiz-topic"></span>
+            <p class="quiz-claim" tabindex="-1"></p>
+
+            <div class="quiz-choices" role="group" aria-label="Your answer">
+              <button type="button" data-choice="myth">Myth</button>
+              <button type="button" data-choice="molecule">Molecule</button>
+            </div>
+
+            <div class="quiz-feedback" aria-live="polite" hidden>
+              <span class="quiz-result"></span>
+              <p class="quiz-answer"></p>
+              <p class="quiz-explain"></p>
+              <div class="quiz-actions">
+                <button type="button" class="btn btn-primary quiz-next">Next claim</button>
+                <a class="quiz-link" href="#">Read the full page &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Results -->
+          <div class="quiz-end" hidden>
+            <span class="quiz-score" tabindex="-1"></span>
+            <h2 class="quiz-end-title"></h2>
+            <p class="quiz-end-text"></p>
+            <ul class="quiz-recap"></ul>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary quiz-restart">Try again</button>
+              <a class="btn btn-ghost" href="checklist.html">Before You Buy &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <noscript>
+          <p>The quiz needs JavaScript. You can still read every answer on the <a href="../index.html#supplements">supplement pages</a>.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ===== References ===== -->
+    <section class="supp-section" id="references">
+      <div class="container prose">
+        <h2>References</h2>
+        <ul class="ref-list">
+          <li>
+            J&auml;ger, R., Kerksick, C. M., Campbell, B. I., Cribb, P. J., Wells, S. D., Skwiat, T. M., Purpura, M., Ziegenfuss, T. N., Ferrando, A. A., Arent, S. M., Smith-Ryan, A. E., Stout, J. R., Arciero, P. J., Ormsbee, M. J., Taylor, L. W., Wilborn, C. D., Kalman, D. S., Kreider, R. B., Willoughby, D. S., . . . Antonio, J. (2017). International Society of Sports Nutrition position stand: Protein and exercise.
+            <em>Journal of the International Society of Sports Nutrition, 14</em>, 20.
+            <a href="https://doi.org/10.1186/s12970-017-0177-8" target="_blank" rel="noopener">https://doi.org/10.1186/s12970-017-0177-8</a>
+          </li>
+          <li>
+            Kreider, R. B., Kalman, D. S., Antonio, J., Ziegenfuss, T. N., Wildman, R., Collins, R., Candow, D. G., Kleiner, S. M., Almada, A. L., &amp; Lopez, H. L. (2017).
+            International Society of Sports Nutrition position stand: Safety and efficacy of creatine supplementation in exercise, sport, and medicine.
+            <em>Journal of the International Society of Sports Nutrition, 14</em>, 18.
+            <a href="https://doi.org/10.1186/s12970-017-0173-z" target="_blank" rel="noopener">https://doi.org/10.1186/s12970-017-0173-z</a>
+          </li>
+          <li>
+            Nutrition Labeling of Dietary Supplements, 21 C.F.R. &sect; 101.36 (2026).
+            <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-C/section-101.36" target="_blank" rel="noopener">https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-C/section-101.36</a>
+          </li>
+          <li>
+            Shaw, G., Lee-Barthel, A., Ross, M. L. R., Wang, B., &amp; Baar, K. (2017). Vitamin C&ndash;enriched gelatin supplementation before intermittent activity augments collagen synthesis.
+            <em>The American Journal of Clinical Nutrition, 105</em>(1), 136&ndash;143.
+            <a href="https://doi.org/10.3945/ajcn.116.138594" target="_blank" rel="noopener">https://doi.org/10.3945/ajcn.116.138594</a>
+          </li>
+          <li>
+            Tang, J. E., Moore, D. R., Kujbida, G. W., Tarnopolsky, M. A., &amp; Phillips, S. M. (2009). Ingestion of whey hydrolysate, casein, or soy protein isolate:
+            Effects on mixed muscle protein synthesis at rest and following resistance exercise in young men.
+            <em>Journal of Applied Physiology, 107</em>(3), 987&ndash;992.
+            <a href="https://doi.org/10.1152/japplphysiol.00076.2009" target="_blank" rel="noopener">https://doi.org/10.1152/japplphysiol.00076.2009</a>
+          </li>
+          <li>
+            Trexler, E. T., Smith-Ryan, A. E., Stout, J. R., Hoffman, J. R., Wilborn, C. D., Sale, C., Kreider, R. B., J&auml;ger, R., Earnest, C. P., Bannock, L., Campbell, B., Kalman, D., Ziegenfuss, T. N., &amp; Antonio, J. (2015).
+            International Society of Sports Nutrition position stand: Beta-alanine.
+            <em>Journal of the International Society of Sports Nutrition, 12</em>, 30.
+            <a href="https://doi.org/10.1186/s12970-015-0090-y" target="_blank" rel="noopener">https://doi.org/10.1186/s12970-015-0090-y</a>
+          </li>
+          <li>
+            U.S. Food and Drug Administration. (n.d.). <em>Small entity compliance guide: Statement of identity, nutrition labeling and ingredient labeling of dietary supplements</em>.
+            <a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-statement-identity-nutrition-labeling-and-ingredient-labeling-dietary" target="_blank" rel="noopener">https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-statement-identity-nutrition-labeling-and-ingredient-labeling-dietary</a>
+          </li>
+          <li>
+            Wolfe, R. R. (2017). Branched-chain amino acids and muscle protein synthesis in humans: Myth or reality?
+            <em>Journal of the International Society of Sports Nutrition, 14</em>, 30.
+            <a href="https://doi.org/10.1186/s12970-017-0184-9" target="_blank" rel="noopener">https://doi.org/10.1186/s12970-017-0184-9</a>
+          </li>
+        </ul>
+        <p><a href="references.html">See all references &rarr;</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-title">Myth <span>or</span> Molecule?</p>
+      <p>An Unessay project for <em>Our Protein Rich World</em>, Duke University.</p>
+      <p class="footer-note">For education only, not medical advice. Talk to a doctor or registered dietitian before starting any supplement.</p>
+    </div>
+  </footer>
+
+  <!-- Quiz questions: one claim per supplement page. "answer" is "myth" or "molecule". -->
+  <script type="application/json" id="quiz-data">
+  [
+    {
+      "topic": "Whey vs. Casein",
+      "page": "whey-casein.html",
+      "claim": "Right after lifting, whey beats casein for building muscle protein.",
+      "answer": "molecule",
+      "explain": "After a workout, whey raised blood leucine more than casein, and muscle protein synthesis was about 122% higher <span class=\"cite\">(Tang et al., 2009)</span>. The catch: casein and soy help too, and getting enough total protein each day matters most <span class=\"cite\">(J&auml;ger et al., 2017)</span>."
+    },
+    {
+      "topic": "BCAAs",
+      "page": "bcaas.html",
+      "claim": "BCAAs alone are enough to build muscle.",
+      "answer": "myth",
+      "explain": "BCAAs are only 3 of the 9 essential amino acids, and your muscle needs all of them to build protein. No human study had measured muscle protein synthesis after BCAAs alone <span class=\"cite\">(Wolfe, 2017)</span>. A complete protein already contains BCAAs."
+    },
+    {
+      "topic": "Collagen",
+      "page": "collagen.html",
+      "claim": "The collagen you eat goes straight to your joints.",
+      "answer": "myth",
+      "explain": "Digestion breaks collagen into amino acids and small peptides, so it can't reach your knee in one piece. That's why the full page rates collagen <strong>Partly true</strong>: in one small study, vitamin C&ndash;enriched gelatin doubled a blood marker of collagen building <span class=\"cite\">(Shaw et al., 2017)</span>."
+    },
+    {
+      "topic": "Creatine",
+      "page": "creatine.html",
+      "claim": "Creatine helps your muscles rebuild energy fast for sprints.",
+      "answer": "molecule",
+      "explain": "Most of your muscle's creatine is stored as phosphocreatine, which helps rebuild ATP fast during all-out, sprint-type efforts <span class=\"cite\">(Kreider et al., 2017)</span>. And no, it's not a steroid: it's a naturally occurring amino acid compound your body already makes."
+    },
+    {
+      "topic": "Beta-Alanine",
+      "page": "beta-alanine.html",
+      "claim": "Beta-alanine helps most in hard efforts that last 1 to 4 minutes.",
+      "answer": "molecule",
+      "explain": "Taking 4&ndash;6 g a day for at least 2&ndash;4 weeks improves performance, mostly in 1&ndash;4 minute efforts <span class=\"cite\">(Trexler et al., 2015)</span>. Not under a minute, though: no benefit was found for shorter efforts. And the tingle is a nerve reaction, not a sign it's working."
+    },
+    {
+      "topic": "Proprietary Blends",
+      "page": "proprietary-blends.html",
+      "claim": "A “proprietary blend” label tells you how much of each ingredient you're getting.",
+      "answer": "myth",
+      "explain": "A proprietary blend only has to list its total weight. Ingredients go in order of weight, but individual amounts aren't required <span class=\"cite\">(U.S. Food and Drug Administration [FDA], n.d.; Nutrition Labeling of Dietary Supplements, 2026)</span>. Buyer beware."
+    }
+  ]
+  </script>
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Before You Buy | Myth or Molecule?</title>
+  <meta name="description" content="A four-step checklist to run through before you spend money on a supplement.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="nav-logo" href="../index.html">Myth <span>or</span> Molecule?</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#supplements">Supplements</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="checklist.html" aria-current="page">Before You Buy</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Shop smarter</p>
+        <h1 class="supp-title">Before You Buy</h1>
+        <p class="supp-summary">Holding a tub in the store, or about to tap &ldquo;add to cart&rdquo;? Run through these four checks first. Tick them off as you go.</p>
+      </div>
+    </header>
+
+    <div class="check-progress">
+      <div class="container" style="display:flex; align-items:center; gap:14px;">
+        <span class="check-count" aria-live="polite">0 / 4 checked</span>
+        <div class="quiz-bar" aria-hidden="true"><span></span></div>
+        <button type="button" class="btn btn-ghost check-reset" style="min-height:38px; padding:0 14px; font-size:0.9rem;">Reset</button>
+      </div>
+    </div>
+
+    <section class="supp-section">
+      <div class="container prose">
+        <ol class="buy-list">
+
+          <!-- 1. Third-party testing -->
+          <li class="buy-item">
+            <div class="buy-head">
+              <input type="checkbox" id="c-seal">
+              <h2><label for="c-seal">Look for a third-party testing seal</label></h2>
+            </div>
+            <div class="buy-body">
+              <p>
+                Independent organizations like <strong>ConsumerLab.com, NSF International, and U.S. Pharmacopeia</strong> test supplements. A product that passes can show their seal,
+                which means it was <strong>properly made</strong>, <strong>contains what the label says</strong>, and <strong>doesn't contain harmful levels of contaminants</strong>
+                <span class="cite">(Office of Dietary Supplements, 2023)</span>.
+              </p>
+              <p>
+                Two catches: a seal <strong>doesn't guarantee</strong> a product is safe or that it works, and the FDA doesn't check whether supplements work before they're sold
+                <span class="cite">(Office of Dietary Supplements, 2023)</span>. That's why steps 2&ndash;4 still matter.
+              </p>
+            </div>
+          </li>
+
+          <!-- 2. Proprietary blends -->
+          <li class="buy-item">
+            <div class="buy-head">
+              <input type="checkbox" id="c-blend">
+              <h2><label for="c-blend">Skip proprietary blends</label></h2>
+            </div>
+            <div class="buy-body">
+              <p>
+                A &ldquo;proprietary blend&rdquo; only has to list its <strong>total weight</strong>. The ingredients go in order of weight, but the amount of each one
+                doesn't have to be listed <span class="cite">(U.S. Food and Drug Administration [FDA], n.d.; Nutrition Labeling of Dietary Supplements, 2026)</span>.
+                If the label hides the doses, you can't do step 4.
+              </p>
+              <p><a href="proprietary-blends.html">See how a blend can hide a tiny dose &rarr;</a></p>
+            </div>
+          </li>
+
+          <!-- 3. Food first -->
+          <li class="buy-item">
+            <div class="buy-head">
+              <input type="checkbox" id="c-food">
+              <h2><label for="c-food">Get protein from food first</label></h2>
+            </div>
+            <div class="buy-body">
+              <p>
+                Digestion breaks <strong>all</strong> food protein, from a chicken breast or a scoop of powder, into amino acids. Your cells build with those.
+                A powder isn't magic. It's just another protein source.
+              </p>
+              <ul>
+                <li>Total protein and calorie intake appears to be the most important factor for results from lifting <span class="cite">(J&auml;ger et al., 2017)</span>. <a href="whey-casein.html">Whey vs. Casein</a></li>
+                <li>A complete protein already contains BCAAs <span class="cite">(Wolfe, 2017)</span>. <a href="bcaas.html">BCAAs</a></li>
+                <li>Collagen is a poor protein for building muscle: it has no tryptophan and is low in leucine <span class="cite">(Oikawa et al., 2020)</span>. <a href="collagen.html">Collagen</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- 4. Dose check -->
+          <li class="buy-item">
+            <div class="buy-head">
+              <input type="checkbox" id="c-dose">
+              <h2><label for="c-dose">Compare the dose to the studies</label></h2>
+            </div>
+            <div class="buy-body">
+              <p>Find the amount per serving on the label. Does it match what the research actually tested?</p>
+              <table class="dose-table">
+                <thead>
+                  <tr><th>Supplement</th><th>What the study used</th><th>Source</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Beta-alanine</td>
+                    <td>4&ndash;6 g per day, for at least 2&ndash;4 weeks</td>
+                    <td><span class="cite">Trexler et al., 2015</span></td>
+                  </tr>
+                  <tr>
+                    <td>Gelatin + vitamin C (collagen)</td>
+                    <td>15 g, 1 hour before exercise (one small study)</td>
+                    <td><span class="cite">Shaw et al., 2017</span></td>
+                  </tr>
+                </tbody>
+              </table>
+              <p>Remember the timing, too: beta-alanine helps mostly with 1&ndash;4 minute efforts, not a 1-rep max. <a href="beta-alanine.html">Beta-Alanine</a></p>
+            </div>
+          </li>
+        </ol>
+
+        <p class="ready" hidden>&#10003; All four checked. You're shopping like a scientist.</p>
+      </div>
+    </section>
+
+    <!-- ===== Red flags ===== -->
+    <section class="supp-section">
+      <div class="container prose">
+        <h2>Red flags on the label (or in the comments)</h2>
+        <p>If you see or hear one of these, slow down. Tap one to see why.</p>
+        <ul class="flags">
+          <li><a href="proprietary-blends.html"><q>Proprietary blend</q><span>The doses are hidden.</span></a></li>
+          <li><a href="bcaas.html"><q>BCAAs build muscle on their own</q><span>3 of 9 essential amino acids isn't enough.</span></a></li>
+          <li><a href="collagen.html"><q>Goes straight to your joints</q><span>Digestion takes it apart first.</span></a></li>
+          <li><a href="beta-alanine.html"><q>Feel the tingle? It's working!</q><span>The tingle is a nerve reaction.</span></a></li>
+        </ul>
+        <p style="margin-top:24px"><a class="btn btn-primary" href="quiz.html">Test yourself with the quiz &rarr;</a></p>
+      </div>
+    </section>
+
+    <!-- ===== References ===== -->
+    <section class="supp-section" id="references">
+      <div class="container prose">
+        <h2>References</h2>
+        <ul class="ref-list">
+          <li>
+            J&auml;ger, R., Kerksick, C. M., Campbell, B. I., Cribb, P. J., Wells, S. D., Skwiat, T. M., Purpura, M., Ziegenfuss, T. N., Ferrando, A. A., Arent, S. M., Smith-Ryan, A. E., Stout, J. R., Arciero, P. J., Ormsbee, M. J., Taylor, L. W., Wilborn, C. D., Kalman, D. S., Kreider, R. B., Willoughby, D. S., . . . Antonio, J. (2017). International Society of Sports Nutrition position stand: Protein and exercise.
+            <em>Journal of the International Society of Sports Nutrition, 14</em>, 20.
+            <a href="https://doi.org/10.1186/s12970-017-0177-8" target="_blank" rel="noopener">https://doi.org/10.1186/s12970-017-0177-8</a>
+          </li>
+          <li>
+            Nutrition Labeling of Dietary Supplements, 21 C.F.R. &sect; 101.36 (2026).
+            <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-C/section-101.36" target="_blank" rel="noopener">https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-C/section-101.36</a>
+          </li>
+          <li>
+            Office of Dietary Supplements. (2023, January 4). <em>Dietary supplements: What you need to know</em>. National Institutes of Health.
+            <a href="https://ods.od.nih.gov/factsheets/WYNTK-Consumer/" target="_blank" rel="noopener">https://ods.od.nih.gov/factsheets/WYNTK-Consumer/</a>
+          </li>
+          <li>
+            Oikawa, S. Y., Kamal, M. J., Webb, E. K., McGlory, C., Baker, S. K., &amp; Phillips, S. M. (2020). Whey protein but not collagen peptides stimulate acute and longer-term muscle protein synthesis with and without resistance exercise in healthy older women: A randomized controlled trial.
+            <em>The American Journal of Clinical Nutrition, 111</em>(3), 708&ndash;718.
+            <a href="https://doi.org/10.1093/ajcn/nqz332" target="_blank" rel="noopener">https://doi.org/10.1093/ajcn/nqz332</a>
+          </li>
+          <li>
+            Shaw, G., Lee-Barthel, A., Ross, M. L. R., Wang, B., &amp; Baar, K. (2017). Vitamin C&ndash;enriched gelatin supplementation before intermittent activity augments collagen synthesis.
+            <em>The American Journal of Clinical Nutrition, 105</em>(1), 136&ndash;143.
+            <a href="https://doi.org/10.3945/ajcn.116.138594" target="_blank" rel="noopener">https://doi.org/10.3945/ajcn.116.138594</a>
+          </li>
+          <li>
+            Trexler, E. T., Smith-Ryan, A. E., Stout, J. R., Hoffman, J. R., Wilborn, C. D., Sale, C., Kreider, R. B., J&auml;ger, R., Earnest, C. P., Bannock, L., Campbell, B., Kalman, D., Ziegenfuss, T. N., &amp; Antonio, J. (2015).
+            International Society of Sports Nutrition position stand: Beta-alanine.
+            <em>Journal of the International Society of Sports Nutrition, 12</em>, 30.
+            <a href="https://doi.org/10.1186/s12970-015-0090-y" target="_blank" rel="noopener">https://doi.org/10.1186/s12970-015-0090-y</a>
+          </li>
+          <li>
+            U.S. Food and Drug Administration. (n.d.). <em>Small entity compliance guide: Statement of identity, nutrition labeling and ingredient labeling of dietary supplements</em>.
+            <a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-statement-identity-nutrition-labeling-and-ingredient-labeling-dietary" target="_blank" rel="noopener">https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-statement-identity-nutrition-labeling-and-ingredient-labeling-dietary</a>
+          </li>
+          <li>
+            Wolfe, R. R. (2017). Branched-chain amino acids and muscle protein synthesis in humans: Myth or reality?
+            <em>Journal of the International Society of Sports Nutrition, 14</em>, 30.
+            <a href="https://doi.org/10.1186/s12970-017-0184-9" target="_blank" rel="noopener">https://doi.org/10.1186/s12970-017-0184-9</a>
+          </li>
+        </ul>
+        <p><a href="references.html">See all references &rarr;</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-title">Myth <span>or</span> Molecule?</p>
+      <p>An Unessay project for <em>Our Protein Rich World</em>, Duke University.</p>
+      <p class="footer-note">For education only, not medical advice. Talk to a doctor or registered dietitian before starting any supplement.</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

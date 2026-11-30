@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proprietary Blends | Myth or Molecule?</title>
+  <meta name="description" content="What does a 'proprietary blend' on a supplement label actually tell you? Learn to read the label before you buy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="nav-logo" href="../index.html">Myth <span>or</span> Molecule?</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#supplements" aria-current="page">Supplements</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="checklist.html">Before You Buy</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="supp verdict-beware">
+
+      <!-- ===== Page header ===== -->
+      <header class="supp-hero">
+        <div class="container">
+          <a class="back-link" href="../index.html#supplements">&larr; All supplements</a>
+          <div class="supp-meta">
+            <span class="supp-num">06 / 06</span>
+            <span class="badge badge-beware">Buyer beware</span>
+          </div>
+          <h1 class="supp-title">Proprietary Blends</h1>
+          <p class="supp-summary">&ldquo;Exclusive formula&rdquo; sounds premium. On the label, it can mean you have no idea how much of anything you're getting.</p>
+        </div>
+      </header>
+
+      <!-- ===== Jump links ===== -->
+      <nav class="jump" aria-label="On this page">
+        <div class="container">
+          <ul>
+            <li><a href="#claim">The Claim</a></li>
+            <li><a href="#science">What Actually Happens</a></li>
+            <li><a href="#evidence">The Evidence</a></li>
+            <li><a href="#verdict">The Verdict</a></li>
+            <li><a href="#references">References</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- ===== 1. The Claim ===== -->
+      <section class="supp-section" id="claim">
+        <div class="container prose">
+          <span class="step-label">Step 1</span>
+          <h2>The Claim</h2>
+          <div class="claims">
+            <blockquote class="claim-bubble">
+              &ldquo;Our exclusive formula.&rdquo;
+              <footer>Printed on the tub</footer>
+            </blockquote>
+          </div>
+          <p>This one isn't a molecule. It's a label trick. But it decides whether you get a real dose of the molecules on the other five pages.</p>
+        </div>
+      </section>
+
+      <!-- ===== 2. What Actually Happens ===== -->
+      <section class="supp-section" id="science">
+        <div class="container prose">
+          <span class="step-label">Step 2</span>
+          <h2>What Actually Happens</h2>
+
+          <h3>What the label has to tell you</h3>
+          <p>
+            In the U.S., supplement labels follow rules set under the <dfn>Dietary Supplement Health and Education Act of 1994 (DSHEA)</dfn>, the federal law that covers dietary supplements.
+            When a company groups ingredients into a <dfn>proprietary blend</dfn>, it only has to list the <strong>total weight of the blend</strong>
+            <span class="cite">(U.S. Food and Drug Administration [FDA], n.d.; Nutrition Labeling of Dietary Supplements, 2026)</span>.
+          </p>
+          <ul class="check-list">
+            <li>The ingredients must be listed <strong>in order of weight</strong>, heaviest first.</li>
+            <li>But the <strong>individual amounts</strong> of each ingredient <strong>don't have to be listed</strong>.</li>
+          </ul>
+
+          <p>Here's what that looks like on a tub. (This label is made up for this page.)</p>
+
+          <div class="label-panel" role="img" aria-label="Sample supplement label: Pump Blend, 3,000 milligrams total, containing glycine, creatine, and beta-alanine with no individual amounts listed">
+            <h4>Supplement Facts</h4>
+            <div class="serving">Serving size: 1 scoop</div>
+            <div class="row blend"><span>Pump Blend&trade;</span><span>3,000 mg</span></div>
+            <div class="ingredients">
+              Glycine <span class="unknown">? mg</span><br>
+              Creatine <span class="unknown">? mg</span><br>
+              Beta-Alanine <span class="unknown">? mg</span>
+            </div>
+            <div class="fine">Ingredients listed in order of weight.</div>
+          </div>
+
+          <p>
+            A 3,000 mg &ldquo;pump blend&rdquo; could be mostly <strong>cheap filler</strong> with only a <strong>tiny dose</strong> of the ingredient you actually wanted.
+            The label is legal either way.
+          </p>
+
+          <!-- Interactive: guess the amount -->
+          <div class="blend-game">
+            <label for="ba-guess">Your guess: how much beta-alanine is in one scoop of Pump Blend?</label>
+            <div class="guess-row">
+              <input type="range" id="ba-guess" min="0" max="3000" step="50" value="1500">
+              <output class="guess-out" for="ba-guess">1,500 mg</output>
+            </div>
+            <button type="button" class="btn btn-primary reveal-btn">Check the label</button>
+
+            <div class="reveal-panel" hidden>
+              <p>You guessed <strong class="your-guess"></strong>. Here's the problem: <strong>the label can't tell you.</strong> Both of these blends are legal, because the ingredients are still in order of weight.</p>
+
+              <div class="scenario">
+                <h4>Blend A: an even split</h4>
+                <div class="split" aria-label="Glycine 1,000 mg, creatine 1,000 mg, beta-alanine 1,000 mg">
+                  <span class="gly" style="width: 33.34%">1,000</span>
+                  <span class="cr" style="width: 33.33%">1,000</span>
+                  <span class="ba" style="width: 33.33%">1,000</span>
+                </div>
+              </div>
+
+              <div class="scenario">
+                <h4>Blend B: mostly filler</h4>
+                <div class="split" aria-label="Glycine 2,900 mg, creatine 80 mg, beta-alanine 20 mg">
+                  <span class="gly" style="width: 96.67%">2,900</span>
+                  <span class="cr" style="width: 2.67%"></span>
+                  <span class="ba" style="width: 0.66%"></span>
+                </div>
+                <p class="split-key" style="margin-top:6px">Creatine: 80 mg &middot; Beta-alanine: 20 mg</p>
+              </div>
+
+              <p class="split-key">
+                <span><i style="background:#9ba3b1"></i>Glycine</span>
+                <span><i style="background:#5aa9ff"></i>Creatine</span>
+                <span><i style="background:var(--accent)"></i>Beta-alanine</span>
+              </p>
+
+              <p class="game-result">
+                Beta-alanine is listed <strong>last</strong>, so it's the lightest ingredient. In a 3,000 mg blend of three ingredients, that means
+                <strong>at most 1,000 mg (1 g)</strong>, and maybe almost none. Studies that found a benefit used <strong>4&ndash;6 g per day</strong>
+                <span class="cite">(Trexler et al., 2015)</span>. Even the best case here is too small.
+                See the <a href="beta-alanine.html">Beta-Alanine page</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 3. The Evidence ===== -->
+      <section class="supp-section" id="evidence">
+        <div class="container prose">
+          <span class="step-label">Step 3</span>
+          <h2>The Evidence</h2>
+          <p>For this page, the &ldquo;evidence&rdquo; is the rulebook itself.</p>
+
+          <div class="evidence-card">
+            <span class="evidence-source">FDA guidance; 21 C.F.R. &sect; 101.36 (2026)</span>
+            <ul class="check-list">
+              <li>A proprietary blend only has to show the <strong>total weight</strong> of the blend.</li>
+              <li>Ingredients must be listed <strong>in order of weight</strong>.</li>
+              <li><strong>Individual amounts aren't required</strong>, so you can't compare the dose to what studies used.</li>
+            </ul>
+          </div>
+
+          <h3>The molecular trick: &ldquo;amino spiking&rdquo;</h3>
+          <p>
+            Protein powders have a similar loophole. Some tests for protein don't measure protein directly. They measure <strong>nitrogen</strong>, an element found in amino acids.
+            U.S. labeling rules let companies calculate protein as <strong>nitrogen &times; 6.25</strong>, without saying where the nitrogen comes from
+            <span class="cite">(Nutrition Labeling of Food, 2026)</span>.
+          </p>
+          <p>
+            So a company can add cheap <dfn>free amino acids</dfn> (single amino acids, not linked into a protein chain), like <strong>glycine</strong>,
+            and the test counts that nitrogen as protein. The protein number on the label goes up, but you aren't getting more real, complete protein.
+            This is known as <strong>&ldquo;nitrogen spiking&rdquo;</strong> <span class="cite">(Harrison-Dunn, 2016)</span>.
+          </p>
+
+          <div class="analogy">
+            <span class="analogy-label">Think of it like this</span>
+            <p>
+              Imagine a teacher who grades essays by counting words instead of reading them. Pad the essay with &ldquo;the the the,&rdquo; and the score goes up.
+              Amino spiking pads the protein count with cheap amino acids the test can't tell apart.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 4. The Verdict ===== -->
+      <section class="supp-section" id="verdict">
+        <div class="container prose">
+          <span class="step-label">Step 4</span>
+          <h2>The Verdict</h2>
+          <div class="verdict-card">
+            <span class="verdict-badge">Buyer beware</span>
+            <p class="verdict-line">&ldquo;Exclusive formula&rdquo; can mean &ldquo;we don't have to tell you the doses.&rdquo; If you can't see the dose, you can't check it against the science.</p>
+            <ul>
+              <li>Proprietary blends only list the total weight, not each ingredient's amount.</li>
+              <li>A blend can be mostly filler and still be labeled legally.</li>
+              <li>Pick products that list every ingredient's amount, so you can compare them to the doses in the studies.</li>
+            </ul>
+          </div>
+          <p style="margin-top:20px"><a class="btn btn-ghost" href="checklist.html">Use the Before You Buy checklist &rarr;</a></p>
+        </div>
+      </section>
+
+      <!-- ===== References ===== -->
+      <section class="supp-section" id="references">
+        <div class="container prose">
+          <h2>References</h2>
+          <ul class="ref-list">
+            <li>
+              Harrison-Dunn, A. (2016, October 20). <em>Nitrogen spiking: The loophole jeopardising protein's podium place</em>. NutraIngredients.
+              <a href="https://www.nutraingredients.com/Article/2016/10/20/protein-spiking-loophole-jeopardises-protein-s-place-on-the-top-podium" target="_blank" rel="noopener">https://www.nutraingredients.com/Article/2016/10/20/protein-spiking-loophole-jeopardises-protein-s-place-on-the-top-podium</a>
+            </li>
+            <li>
+              Nutrition Labeling of Dietary Supplements, 21 C.F.R. &sect; 101.36 (2026).
+              <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-C/section-101.36" target="_blank" rel="noopener">https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-C/section-101.36</a>
+            </li>
+            <li>
+              Nutrition Labeling of Food, 21 C.F.R. &sect; 101.9 (2026).
+              <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9" target="_blank" rel="noopener">https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9</a>
+            </li>
+            <li>
+              Trexler, E. T., Smith-Ryan, A. E., Stout, J. R., Hoffman, J. R., Wilborn, C. D., Sale, C., Kreider, R. B., J&auml;ger, R., Earnest, C. P., Bannock, L., Campbell, B., Kalman, D., Ziegenfuss, T. N., &amp; Antonio, J. (2015).
+              International Society of Sports Nutrition position stand: Beta-alanine.
+              <em>Journal of the International Society of Sports Nutrition, 12</em>, 30.
+              <a href="https://doi.org/10.1186/s12970-015-0090-y" target="_blank" rel="noopener">https://doi.org/10.1186/s12970-015-0090-y</a>
+            </li>
+            <li>
+              U.S. Food and Drug Administration. (n.d.). <em>Small entity compliance guide: Statement of identity, nutrition labeling and ingredient labeling of dietary supplements</em>.
+              <a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-statement-identity-nutrition-labeling-and-ingredient-labeling-dietary" target="_blank" rel="noopener">https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-statement-identity-nutrition-labeling-and-ingredient-labeling-dietary</a>
+            </li>
+          </ul>
+          <p><a href="references.html">See all references &rarr;</a></p>
+        </div>
+      </section>
+
+    </article>
+
+    <!-- ===== Prev / next (last page: no next) ===== -->
+    <nav class="container pager" aria-label="More supplements">
+      <a class="prev" href="beta-alanine.html"><small>&larr; Previous</small><strong>Beta-Alanine</strong></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-title">Myth <span>or</span> Molecule?</p>
+      <p>An Unessay project for <em>Our Protein Rich World</em>, Duke University.</p>
+      <p class="footer-note">For education only, not medical advice. Talk to a doctor or registered dietitian before starting any supplement.</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
