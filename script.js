@@ -262,6 +262,53 @@ document.addEventListener("DOMContentLoaded", () => {
     update();
   }
 
+  /* ---------- RCSB Mol* 3D viewer ----------
+     Markup: figure.molviewer[data-pdb] > .molviewer-stage[id] > button.mol-load
+     The viewer library is large, so it's only downloaded when a reader taps the button. */
+  const MOLSTAR = "https://cdn.jsdelivr.net/npm/@rcsb/rcsb-molstar@2.14.7/build/dist/viewer/";
+  let molstarReady = null;
+  const loadMolstar = () => {
+    if (molstarReady) return molstarReady;
+    molstarReady = new Promise((resolve, reject) => {
+      const css = document.createElement("link");
+      css.rel = "stylesheet";
+      css.href = MOLSTAR + "rcsb-molstar.css";
+      document.head.appendChild(css);
+      const js = document.createElement("script");
+      js.src = MOLSTAR + "rcsb-molstar.js";
+      js.onload = () => resolve(window.rcsbMolstar);
+      js.onerror = reject;
+      document.head.appendChild(js);
+    });
+    return molstarReady;
+  };
+  document.querySelectorAll(".molviewer").forEach((fig) => {
+    const stage = fig.querySelector(".molviewer-stage");
+    const btn = fig.querySelector(".mol-load");
+    if (!stage || !btn) return;
+    btn.addEventListener("click", async () => {
+      btn.disabled = true;
+      btn.textContent = "Loading\u2026";
+      try {
+        const lib = await loadMolstar();
+        stage.innerHTML = "";
+        stage.classList.add("loaded");
+        const viewer = new lib.Viewer(stage.id, {
+          layoutShowControls: false,
+          layoutShowSequence: false,
+          layoutShowLog: false,
+          showImportControls: false,
+          showSessionControls: false,
+          viewportShowExpand: true,
+        });
+        await viewer.loadPdbId(fig.dataset.pdb.toLowerCase());
+      } catch (e) {
+        stage.classList.remove("loaded");
+        stage.innerHTML = '<p class="mol-hint">The 3D viewer couldn\'t load. Use the RCSB link below instead.</p>';
+      }
+    });
+  });
+
   /* ---------- Fade cards in as they scroll into view ---------- */
   const targets = document.querySelectorAll(".card, .step, .tool, .stat, .reaction, .evidence-card, .verdict-card, .compare, .chart-card, .helix-figure, .picker");
   if ("IntersectionObserver" in window) {

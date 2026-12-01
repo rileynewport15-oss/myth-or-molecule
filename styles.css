@@ -1400,3 +1400,48 @@ dfn {
 }
 .bar-fill.soy { background: #c08bff; }
 @media (prefers-reduced-motion: reduce) { .beaker.casein::after { animation: none; } }
+
+/* "+" between chips in a molecule diagram */
+.chip-plus { color: var(--muted); font-weight: 700; padding: 0 2px; }
+
+/* =========================================================
+   RCSB Mol* 3D viewer (loads only when the reader taps the button)
+   ========================================================= */
+.molviewer {
+  margin: 28px 0;
+  padding: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.molviewer-stage {
+  position: relative;
+  height: 360px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 8px;
+  text-align: center;
+}
+@media (min-width: 760px) { .molviewer-stage { height: 440px; } }
+.molviewer-stage .mol-hint { margin: 0; padding: 0 16px; font-size: 0.85rem; color: #4b5563; }
+.molviewer-stage.loaded { display: block; }
+.molviewer-stage.loaded .msp-plugin { position: absolute; inset: 0; }
+.molviewer figcaption { margin-top: 10px; font-size: 0.92rem; color: var(--muted); }
+.molviewer figcaption strong { color: var(--text); }
+.molviewer figcaption a { display: inline-block; margin-top: 4px; font-weight: 600; }
+
+/* Home: verdict key + the catch behind an asterisk */
+.verdict-key { display: grid; gap: 10px; margin: 0 0 24px; }
+@media (min-width: 640px) { .verdict-key { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 960px) { .verdict-key { grid-template-columns: repeat(4, 1fr); } }
+.verdict-key > div { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.verdict-key dt, .verdict-key dd { margin: 0; }
+.verdict-key dd { font-size: 0.9rem; color: var(--muted); }
+.verdict-key .badge { font-size: 0.8rem; }
+.card-catch { margin: -4px 0 12px; font-size: 0.88rem; color: var(--partly); }
+.card-claim { flex: 0; }
+.card-link { margin-top: auto; }

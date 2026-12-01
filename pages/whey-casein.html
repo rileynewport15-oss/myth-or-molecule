@@ -91,6 +91,10 @@
             <li><strong>Whey</strong> is <dfn>acid soluble</dfn>: it stays dissolved in stomach acid, so it's digested <strong>fast</strong> and amino acids flood into your blood.</li>
             <li><strong>Casein</strong> is a &ldquo;slow&rdquo; protein. It's digested <strong>slowly</strong>, so its amino acids trickle into your blood over time.</li>
           </ul>
+          <p>
+            Why is casein slow? In the stomach, casein <strong>clots</strong> into clumps, like curds. Those clumps leave the stomach slowly, which is probably why casein's
+            amino acids reach the blood more slowly. Whey, a soluble protein, empties from the stomach quickly <span class="cite">(Boirie et al., 1997)</span>.
+          </p>
 
           <div class="compare" aria-label="What happens to whey and casein in stomach acid">
             <div class="compare-panel">
@@ -101,11 +105,27 @@
             </div>
             <div class="compare-panel">
               <h4>Casein</h4>
-              <div class="beaker casein" aria-hidden="true"><span class="beaker-label">Stomach acid</span></div>
+              <div class="beaker" aria-hidden="true">
+                <span class="beaker-label">Stomach acid</span>
+                <span class="curd c1"></span><span class="curd c2"></span><span class="curd c3"></span>
+              </div>
               <span class="speed slow">Digests slowly</span>
-              <p>A &ldquo;slow&rdquo; protein: amino acids are released bit by bit.</p>
+              <p>Clots into curd-like clumps that leave the stomach slowly.</p>
             </div>
           </div>
+
+          <figure class="molviewer" data-pdb="1BEB">
+            <div class="molviewer-stage" id="mol-1beb">
+              <button type="button" class="btn btn-primary mol-load">Load the 3D model</button>
+              <p class="mol-hint">Opens an interactive viewer (a large download, best on Wi-Fi).</p>
+            </div>
+            <figcaption>
+              You're looking at <strong>beta-lactoglobulin</strong>, a whey protein from cow's milk, as real scientists mapped it atom by atom. Drag to rotate; pinch or scroll to zoom
+              <span class="cite">(RCSB Protein Data Bank, 1997)</span>.
+              <a href="https://www.rcsb.org/structure/1BEB" target="_blank" rel="noopener">Open PDB 1BEB on RCSB</a>
+            </figcaption>
+          </figure>
+
 
           <h3>Leucine flips the &ldquo;start building&rdquo; switch</h3>
           <p>
@@ -183,7 +203,7 @@
             <span class="verdict-badge">Molecule*</span>
             <p class="verdict-line">Whey has a real edge right after training. But for results from lifting, getting enough total protein each day matters most.</p>
             <ul>
-              <li>Both come from milk. Whey is a &ldquo;fast&rdquo; protein; casein is a &ldquo;slow&rdquo; one.</li>
+              <li>Both come from milk. Whey is a &ldquo;fast&rdquo; protein; casein clots in the stomach and is a &ldquo;slow&rdquo; one.</li>
               <li>After lifting, whey raised blood leucine more and led to about 122% more muscle protein synthesis than casein <span class="cite">(Tang et al., 2009)</span>.</li>
               <li><strong>The catch:</strong> whey, casein, and soy can all help build muscle. Total protein and calorie intake appears to be the most important factor for results from resistance training <span class="cite">(J&auml;ger et al., 2017)</span>.</li>
             </ul>
@@ -197,9 +217,18 @@
           <h2>References</h2>
           <ul class="ref-list">
             <li>
+              Boirie, Y., Dangin, M., Gachon, P., Vasson, M.-P., Maubois, J.-L., &amp; Beaufr&egrave;re, B. (1997). Slow and fast dietary proteins differently modulate postprandial protein accretion.
+              <em>Proceedings of the National Academy of Sciences, 94</em>(26), 14930&ndash;14935.
+              <a href="https://doi.org/10.1073/pnas.94.26.14930" target="_blank" rel="noopener">https://doi.org/10.1073/pnas.94.26.14930</a>
+            </li>
+            <li>
               J&auml;ger, R., Kerksick, C. M., Campbell, B. I., Cribb, P. J., Wells, S. D., Skwiat, T. M., Purpura, M., Ziegenfuss, T. N., Ferrando, A. A., Arent, S. M., Smith-Ryan, A. E., Stout, J. R., Arciero, P. J., Ormsbee, M. J., Taylor, L. W., Wilborn, C. D., Kalman, D. S., Kreider, R. B., Willoughby, D. S., . . . Antonio, J. (2017). International Society of Sports Nutrition position stand: Protein and exercise.
               <em>Journal of the International Society of Sports Nutrition, 14</em>, 20.
               <a href="https://doi.org/10.1186/s12970-017-0177-8" target="_blank" rel="noopener">https://doi.org/10.1186/s12970-017-0177-8</a>
+            </li>
+            <li>
+              RCSB Protein Data Bank. (1997). Bovine beta-lactoglobulin, lattice X [3D protein structure, PDB ID: 1BEB].
+              <a href="https://www.rcsb.org/structure/1BEB" target="_blank" rel="noopener">https://www.rcsb.org/structure/1BEB</a>
             </li>
             <li>
               Tang, J. E., Moore, D. R., Kujbida, G. W., Tarnopolsky, M. A., &amp; Phillips, S. M. (2009). Ingestion of whey hydrolysate, casein, or soy protein isolate:
@@ -208,8 +237,7 @@
               <a href="https://doi.org/10.1152/japplphysiol.00076.2009" target="_blank" rel="noopener">https://doi.org/10.1152/japplphysiol.00076.2009</a>
             </li>
           </ul>
-          <!-- TODO: add a PDB structure citation for beta-lactoglobulin (a whey protein) once an entry is chosen. -->
-          <p><a href="references.html">See all references &rarr;</a></p>
+                    <p><a href="references.html">See all references &rarr;</a></p>
         </div>
       </section>
 
@@ -217,7 +245,7 @@
 
     <!-- ===== Prev / next (first page: no previous) ===== -->
     <nav class="container pager" aria-label="More supplements">
-      <a class="next" href="bcaas.html"><small>Next &rarr;</small><strong>BCAAs</strong></a>
+      <a class="next" href="bcaas.html"><small>Next &rarr;</small> <strong>BCAAs</strong></a>
     </nav>
   </main>
 

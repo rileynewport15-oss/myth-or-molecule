@@ -109,40 +109,56 @@
             <dfn>ADP</dfn>, a &ldquo;used&rdquo; version of ATP.
           </p>
           <p>
-            An <dfn>enzyme</dfn>, a protein that speeds up a chemical reaction, called <strong>creatine kinase</strong> attaches a phosphate to creatine.
-            The result is <dfn>phosphocreatine</dfn>: creatine with a phosphate attached. During hard efforts, phosphocreatine's phosphate is used to
-            rebuild ATP from ADP fast, which keeps ATP available during all-out, sprint-type exercise <span class="cite">(Kreider et al., 2017)</span>.
+            An <dfn>enzyme</dfn>, a protein that speeds up a chemical reaction, called <strong>creatine kinase</strong> works in both directions.
+            When your muscle is resting, it takes a phosphate from spare ATP and attaches it to creatine. That makes <dfn>phosphocreatine</dfn> (creatine with a phosphate attached), plus ADP.
+          </p>
+          <p>
+            When the muscle starts working hard, the <strong>same enzyme runs in reverse</strong>: phosphocreatine hands its phosphate back to ADP, rebuilding ATP.
+            This backup supply lasts only about <strong>15 seconds</strong> <span class="cite">(Betts et al., 2022)</span>, which is why it matters most for all-out,
+            sprint-type efforts <span class="cite">(Kreider et al., 2017)</span>.
           </p>
 
           <figure class="reaction" aria-labelledby="rxn-cap">
-            <p class="reaction-title" id="rxn-cap">How phosphocreatine rebuilds ATP</p>
+            <p class="reaction-title" id="rxn-cap">During a hard effort: creatine kinase rebuilds ATP</p>
             <div class="reaction-row">
               <div class="mol">
-                <div class="mol-art"><span class="chip chip-cr">Cr</span><span class="chip chip-p">P</span></div>
+                <div class="mol-art" aria-hidden="true"><span class="chip chip-cr">Cr</span><span class="chip chip-p">P</span></div>
                 <span class="mol-name">Phosphocreatine</span>
                 <span class="mol-note">creatine + a phosphate</span>
               </div>
               <div class="arrow" aria-hidden="true"></div>
               <div class="mol mol-enzyme">
-                <div class="mol-art"><span class="chip chip-p moving">P</span></div>
-                <span class="mol-name">Phosphate handoff</span>
-                <span class="mol-note">the phosphate goes to ADP</span>
+                <div class="mol-art" aria-hidden="true"><span class="chip chip-p moving">P</span></div>
+                <span class="mol-name">Creatine kinase</span>
+                <span class="mol-note">the enzyme hands the phosphate back to ADP</span>
               </div>
               <div class="arrow" aria-hidden="true"></div>
               <div class="mol">
-                <div class="mol-art"><span class="chip chip-ad">ADP</span><span class="chip chip-p">P</span></div>
+                <div class="mol-art" aria-hidden="true"><span class="chip chip-ad">ADP</span><span class="chip-plus">+</span><span class="chip chip-p">P</span></div>
                 <span class="mol-name">ATP, rebuilt</span>
-                <span class="mol-note">ready to power the next rep</span>
+                <span class="mol-note">ADP + phosphate = ATP, ready for the next rep</span>
               </div>
             </div>
+            <p class="chart-note">At rest it runs the other way: ATP + creatine &rarr; ADP + phosphocreatine <span class="cite">(Betts et al., 2022)</span>.</p>
           </figure>
-          <!-- TODO: add a 3D structure image of creatine kinase from the RCSB PDB here once an entry is chosen (and add it to References). -->
+
+          <figure class="molviewer" data-pdb="1I0E">
+            <div class="molviewer-stage" id="mol-1i0e">
+              <button type="button" class="btn btn-primary mol-load">Load the 3D model</button>
+              <p class="mol-hint">Opens an interactive viewer (a large download, best on Wi-Fi).</p>
+            </div>
+            <figcaption>
+              You're looking at <strong>human muscle creatine kinase</strong>, the enzyme that moves phosphates between creatine and ATP. Drag to rotate; pinch or scroll to zoom
+              <span class="cite">(RCSB Protein Data Bank, 2003)</span>.
+              <a href="https://www.rcsb.org/structure/1I0E" target="_blank" rel="noopener">Open PDB 1I0E on RCSB</a>
+            </figcaption>
+          </figure>
 
           <div class="analogy">
             <span class="analogy-label">Think of it like this</span>
             <p>
-              ATP is a charged battery. Using it for a rep drains it into ADP. Phosphocreatine is a stack of spare charges sitting right next to the battery,
-              ready to snap back in so you can keep going.
+              ATP is a charged battery. Using it for a rep drains it into ADP. Phosphocreatine is a stack of spare charges sitting right next to the battery.
+              Creatine kinase is the hand that loads spare charges while you rest, and snaps them back into the battery during a hard set. The stack runs out fast, in about 15 seconds.
             </p>
           </div>
 
@@ -213,10 +229,19 @@
           <h2>References</h2>
           <ul class="ref-list">
             <li>
+              Betts, J. G., Young, K. A., Wise, J. A., Johnson, E., Poe, B., Kruse, D. H., Korol, O., Johnson, J. E., Womble, M., &amp; DeSaix, P. (2022).
+              <em>Anatomy and physiology 2e</em> (Section 10.3). OpenStax.
+              <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation" target="_blank" rel="noopener">https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation</a>
+            </li>
+            <li>
               Kreider, R. B., Kalman, D. S., Antonio, J., Ziegenfuss, T. N., Wildman, R., Collins, R., Candow, D. G., Kleiner, S. M., Almada, A. L., &amp; Lopez, H. L. (2017).
               International Society of Sports Nutrition position stand: Safety and efficacy of creatine supplementation in exercise, sport, and medicine.
               <em>Journal of the International Society of Sports Nutrition, 14</em>, 18.
               <a href="https://doi.org/10.1186/s12970-017-0173-z" target="_blank" rel="noopener">https://doi.org/10.1186/s12970-017-0173-z</a>
+            </li>
+            <li>
+              RCSB Protein Data Bank. (2003). Crystal structure of creatine kinase from human muscle [3D protein structure, PDB ID: 1I0E].
+              <a href="https://www.rcsb.org/structure/1I0E" target="_blank" rel="noopener">https://www.rcsb.org/structure/1I0E</a>
             </li>
           </ul>
           <p><a href="references.html">See all references &rarr;</a></p>
@@ -227,8 +252,8 @@
 
     <!-- ===== Prev / next ===== -->
     <nav class="container pager" aria-label="More supplements">
-      <a class="prev" href="collagen.html"><small>&larr; Previous</small><strong>Collagen</strong></a>
-      <a class="next" href="beta-alanine.html"><small>Next &rarr;</small><strong>Beta-Alanine</strong></a>
+      <a class="prev" href="collagen.html"><small>&larr; Previous</small> <strong>Collagen</strong></a>
+      <a class="next" href="beta-alanine.html"><small>Next &rarr;</small> <strong>Beta-Alanine</strong></a>
     </nav>
   </main>
 
